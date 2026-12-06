@@ -1,8 +1,9 @@
 feature,importance
-t1_close_ATR_14,0.398859
-t5_kcue_20_2,0.175183
-t3_kcle_20_2,0.116607
-t1_close_VWAP,0.095446
-t1_close_DMP_14,0.087549
-t3_hv_10,0.066904
-t1_open_ATR_14_Slope,0.059452
+t1_close_ATR_14,0.394202
+t10_superts_10_3,0.144709
+t1_close_VWAP,0.092993
+t1_open_DMP_14,0.090763
+t3_kcle_20_2,0.086527
+t3_hv_30,0.063932
+t5_obv_sma20,0.063635
+t1_open_ATR_14_Slope,0.063238
