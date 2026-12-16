@@ -390,7 +390,7 @@
   "SPAX": 1,
   "AEHG": 1,
   "CCXI": 1,
-  "SITC": 2,
+  "SITC": 3,
   "BCAR": 1,
   "FENC": 1,
   "EVEX": 1,
@@ -1019,7 +1019,7 @@
   "BKD": 3,
   "STLN": 2,
   "PCT": 2,
-  "OMH": 1,
+  "OMH": 2,
   "NVDX": 6,
   "ABEO": 2,
   "UNIT": 4,
@@ -1051,7 +1051,7 @@
   "YMM": 3,
   "IVR": 3,
   "JBI": 1,
-  "NEBX": 1,
+  "NEBX": 2,
   "NTLA": 3,
   "NAVI": 2,
   "CRMD": 1,
@@ -1335,5 +1335,9 @@
   "XPRO": 1,
   "ARMP": 1,
   "BTDL": 1,
-  "OVID": 1
+  "OVID": 1,
+  "WULX": 1,
+  "UA": 1,
+  "IGC": 1,
+  "BGL": 1
 }
